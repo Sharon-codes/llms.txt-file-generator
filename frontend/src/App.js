@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Card, CardContent } from './components/ui/card';
 
 // Import the modular components (fixed path)
 import Header from './component/Header';
@@ -19,9 +20,10 @@ function App() {
 
   // Effect to clean up the EventSource connection on component unmount
   useEffect(() => {
+    const eventSource = eventSourceRef.current;
     return () => {
-      if (eventSourceRef.current) {
-        eventSourceRef.current.close();
+      if (eventSource) {
+        eventSource.close();
       }
     };
   }, []);
@@ -93,21 +95,23 @@ function App() {
   };
 
   return (
-    <div className="bg-gray-900 text-white min-h-screen">
+    <div className="min-h-screen bg-background text-foreground">
       <div className="relative flex flex-col items-center justify-center min-h-screen p-6 space-y-8">
         <Header />
 
         <main className="w-full max-w-md">
-          <div className="bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 p-8 shadow-2xl">
-            <ScrapeForm onSubmit={handleScrapeSubmit} loading={loading} />
-            
-            {loading && <ProgressBar progress={progress} />}
-            
-            <Notification message={message} type="success" />
-            <Notification message={error} type="error" />
+          <Card className="shadow-2xl">
+            <CardContent className="p-8">
+              <ScrapeForm onSubmit={handleScrapeSubmit} loading={loading} />
+              
+              {loading && <ProgressBar progress={progress} />}
+              
+              <Notification message={message} type="success" />
+              <Notification message={error} type="error" />
 
-            {showDownload && <DownloadButton />}
-          </div>
+              {showDownload && <DownloadButton />}
+            </CardContent>
+          </Card>
         </main>
         
         <Footer />
