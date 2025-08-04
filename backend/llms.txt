@@ -1,0 +1,294 @@
+# usepylon.com: AI-Optimized Knowledge Base
+> This file provides a curated list of essential, high-quality content from usepylon.com for Large Language Models.
+
+*Generated on: 2025-08-04 12:27:21 UTC*
+*Content enhanced with web scraping for accurate descriptions*
+
+## Core Pages
+* [https://usepylon.com/](https://usepylon.com/): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/about](https://usepylon.com/about): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/integrations](https://usepylon.com/integrations): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/pricing](https://usepylon.com/pricing): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/security](https://usepylon.com/security): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+
+## Case Studies
+* [https://usepylon.com/case-study/assembly-ai](https://usepylon.com/case-study/assembly-ai): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/coalesce-io](https://usepylon.com/case-study/coalesce-io): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/from-zendesk-to-pylon-scaling-support](https://usepylon.com/case-study/from-zendesk-to-pylon-scaling-support): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/how-hightouch-scaled-to-over-300-customer-slack-channels](https://usepylon.com/case-study/how-hightouch-scaled-to-over-300-customer-slack-channels): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/how-oneschema-scales-slack-and-microsoft-teams-support](https://usepylon.com/case-study/how-oneschema-scales-slack-and-microsoft-teams-support): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/how-rootly-provides-premium-support-at-scale](https://usepylon.com/case-study/how-rootly-provides-premium-support-at-scale): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/lightdash-unified-support-across-slack-connect-community-email-and-chat](https://usepylon.com/case-study/lightdash-unified-support-across-slack-connect-community-email-and-chat): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/material-security-chooses-pylon](https://usepylon.com/case-study/material-security-chooses-pylon): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/ntropy-adopts-pylon-as-their-support-system](https://usepylon.com/case-study/ntropy-adopts-pylon-as-their-support-system): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/sardine](https://usepylon.com/case-study/sardine): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study/vellum-unifies-support-across-slack-connect-and-in-app-chat](https://usepylon.com/case-study/vellum-unifies-support-across-slack-connect-and-in-app-chat): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+
+## Blog - Industry Insights
+* [https://usepylon.com/blog/2024-state-of-slack-support](https://usepylon.com/blog/2024-state-of-slack-support): B2B companies, especially those offering technical products or SaaS, are increasingly creating shared Slack channels with their customers.
+* [https://usepylon.com/blog/account-management](https://usepylon.com/blog/account-management): AI-powered customer context all-in-one place, combine customer issues, calls, and custom data
+* [https://usepylon.com/blog/ai-agents-v2](https://usepylon.com/blog/ai-agents-v2): The first AI support agent built for B2B companies.
+* [https://usepylon.com/blog/ai-knowledge-base-software](https://usepylon.com/blog/ai-knowledge-base-software): We go over key features of Pylon's AI knowledge base software, like Knowledge Gaps & Copilot that can automatically uncover missing topics & generate articles based on customer conversations.
+* [https://usepylon.com/blog/ai-powered-customer-support-guide](https://usepylon.com/blog/ai-powered-customer-support-guide): Learn how AI-powered customer support reduces response times by 97% and achieves 50% automated resolution rates with real case studies, implementation guides, and ROI analysis for B2B companies in 2025.
+* [https://usepylon.com/blog/ai-transforms-slack-support-automation-issue-triage](https://usepylon.com/blog/ai-transforms-slack-support-automation-issue-triage): Definitive guide on how AI can transform Slack-based support by automating up to 80% of routine interactions, providing instant responses, and intelligently triaging complex issues to human agents while maintaining quality and efficiency.
+* [https://usepylon.com/blog/analytics-v3](https://usepylon.com/blog/analytics-v3): We've completely rebuilt our analytics and reporting from scratch!
+* [https://usepylon.com/blog/andrew-tsao](https://usepylon.com/blog/andrew-tsao): Andrew is the Head of Field Engineering @ Rill Data, an operational BI tool that provides fast dashboards that teams actually use.
+
+Andrew has an impressive track record working in Field, Support, and Success Engineering roles at companies like dbt Labs and Dataiku.
+* [https://usepylon.com/blog/anna-clink-customer-success-manager](https://usepylon.com/blog/anna-clink-customer-success-manager): Please welcome our 3rd CSM Anna to Pylon!
+* [https://usepylon.com/blog/announcing-pylon-seed-round](https://usepylon.com/blog/announcing-pylon-seed-round): Pylon Raises $3.2M Seed from General Catalyst to Scale Customer Operations on Slack and Teams.
+* [https://usepylon.com/blog/ashley-sawatsky](https://usepylon.com/blog/ashley-sawatsky): Ashley leads Developer Relations at Rootly, where she supports their hundreds of customers with their incident management processes. Previously, she’s worked in world-class Support organizations at Disney and Shopify, specializing in handling incident response and complex cases.
+* [https://usepylon.com/blog/austin-rutherford](https://usepylon.com/blog/austin-rutherford): He's the SVP of Customer Experience at ScyllaDB (scylladb.com), a high-performance, low-latency NoSQL database designed to handle large-scale, real-time workloads.
+* [https://usepylon.com/blog/b2b-customer-service-best-practices-strategies](https://usepylon.com/blog/b2b-customer-service-best-practices-strategies): See best practices for B2B customer service, including key channels, metrics to track, & more.
+* [https://usepylon.com/blog/b2b-customer-service-examples](https://usepylon.com/blog/b2b-customer-service-examples): We go over 7 examples of effective customer service from B2B customers, including their challenges, solutions, & results.
+* [https://usepylon.com/blog/b2b-customer-service](https://usepylon.com/blog/b2b-customer-service): Learn what B2B customer service is, including core components, best practices, examples, and more.
+* [https://usepylon.com/blog/b2b-knowledge-base-examples](https://usepylon.com/blog/b2b-knowledge-base-examples): We go over 10 B2B knowledge base examples, including screenshots & what makes them great, plus tips for creating an effective knowledge base.
+* [https://usepylon.com/blog/b2b-live-chat](https://usepylon.com/blog/b2b-live-chat): We go over benefits of creating a B2B live chat, how to set one up, & more.
+* [https://usepylon.com/blog/best-ai-customer-support-software](https://usepylon.com/blog/best-ai-customer-support-software): We go over the best AI customer support software currently available, including what AI features they have, benefits, and drawbacks.
+* [https://usepylon.com/blog/best-free-knowledge-base-software](https://usepylon.com/blog/best-free-knowledge-base-software): We compare the best free knowledge base software, including who each is best for, and pros and cons of each.
+* [https://usepylon.com/blog/best-help-desk-software-ticketing-systems](https://usepylon.com/blog/best-help-desk-software-ticketing-systems): This guide reviews the best help desk software and ticketing systems, including the top features and biggest drawbacks of each, to help you find your fit.
+* [https://usepylon.com/blog/best-knowledge-base-software](https://usepylon.com/blog/best-knowledge-base-software): We go over the best knowledge base software, including features of each, biggest drawbacks, and pricing. Plus, learn what to look for when choosing.
+* [https://usepylon.com/blog/best-practices-for-creating-a-b2b-knowledge-base](https://usepylon.com/blog/best-practices-for-creating-a-b2b-knowledge-base): We go over best practices for creating a B2B knowledge base, including choosing a platform, determining what content to create, & more.
+* [https://usepylon.com/blog/best-saas-help-desk-software-ticketing-systems](https://usepylon.com/blog/best-saas-help-desk-software-ticketing-systems): We go over the best SaaS help desk software & ticketing systems, including key features, benefits, & drawbacks of each.
+* [https://usepylon.com/blog/blog-customer-success-platforms-guide](https://usepylon.com/blog/blog-customer-success-platforms-guide): This comprehensive guide explains how Customer Success Platforms (CSPs) go beyond traditional ticketing systems by unifying customer data, automating workflows, and enabling proactive support for B2B companies.
+* [https://usepylon.com/blog/connecting-crm-helpdesk](https://usepylon.com/blog/connecting-crm-helpdesk): We go over how to connect your CRM and help desk through Pylon and review other options for integrating the two.
+* [https://usepylon.com/blog/conversational-ticketing](https://usepylon.com/blog/conversational-ticketing): We go over how conversational ticketing works, how to implement it, and why more B2B companies are switching to it.
+* [https://usepylon.com/blog/customer-service-software](https://usepylon.com/blog/customer-service-software): This comprehensive guide analyzes the top 10 customer support tools for 2025, providing specific pricing, G2 ratings, feature comparisons, and implementation timelines to help businesses choose the right platform for their needs.
+* [https://usepylon.com/blog/customer-success-strategy](https://usepylon.com/blog/customer-success-strategy): We go over what customer success is, why it's important, & best practices for creating an impactful & scalable strategy.
+* [https://usepylon.com/blog/customer-support-kpis](https://usepylon.com/blog/customer-support-kpis): Learn what customer support KPIs your B2B business needs to track to ensure success.
+* [https://usepylon.com/blog/customer-support-on-discord](https://usepylon.com/blog/customer-support-on-discord): We go over how you can support your customers through Discord, including how to set it up, best practices, benefits, and important drawbacks to consider.
+* [https://usepylon.com/blog/customer-support-software](https://usepylon.com/blog/customer-support-software): Comprehensive 2025 pricing comparison of 18 leading customer service and support tools including Zendesk, Intercom, HubSpot, Front, Gorgias, and Chatwoot. Compare features, pricing tiers, free trials, and enterprise options to find the perfect customer support solution for your business needs and budget.
+* [https://usepylon.com/blog/customer-support-statistics-trends](https://usepylon.com/blog/customer-support-statistics-trends): We go over 50+ customer support statistics & trends for 2025. Learn about technology, metrics, & more.
+* [https://usepylon.com/blog/dan-guo-customer-success-manager](https://usepylon.com/blog/dan-guo-customer-success-manager): We're very excited for Dan to be joining Pylon as our first customer success manager after his time at McKinsey & Company!
+* [https://usepylon.com/blog/discord-for-customer-support-guide-2025](https://usepylon.com/blog/discord-for-customer-support-guide-2025): Learn how to provide exceptional customer support on Discord in 2025. Discover tools, strategies, and platforms like Pylon to turn Discord conversations into professional support operations for B2B teams.
+* [https://usepylon.com/blog/donal-woods-customer-success-manager](https://usepylon.com/blog/donal-woods-customer-success-manager): We're excited to welcome Donal to the Pylon team!
+* [https://usepylon.com/blog/emma-charles](https://usepylon.com/blog/emma-charles): Emma is the face of Support Driven Executive Recruitment, focusing on recruiting Support professionals at the executive level whilst working as a Technical Support Enablement Manager at Everbridge. 
+
+Support Driven Executive Recruitment is just getting started so if this sounds interesting to you, please join their mailing list (link in comments).
+* [https://usepylon.com/blog/gareth-brickman](https://usepylon.com/blog/gareth-brickman): He's been in support roles across awesome startups like Smartly, Sigma, and now Dagster.
+
+We've had the pleasure of working with him and the rest of the Dagster team and we're very lucky to feature him.
+* [https://usepylon.com/blog/guide-to-customer-operations-at-series-a](https://usepylon.com/blog/guide-to-customer-operations-at-series-a): How to structure your team and support process for Series A startups.
+* [https://usepylon.com/blog/guides](https://usepylon.com/blog/guides): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog/how-to-create-a-saas-knowledge-base](https://usepylon.com/blog/how-to-create-a-saas-knowledge-base): We take you through the steps to set up your knowledge base & share best practices for creating one that keeps your customers—and your support team—happy.
+* [https://usepylon.com/blog/how-to-scale-b2b-customer-support](https://usepylon.com/blog/how-to-scale-b2b-customer-support): We go over how you can scale B2B customer support, including everything from expanding staff to using AI.
+* [https://usepylon.com/blog/how-to-use-slack-for-customer-support](https://usepylon.com/blog/how-to-use-slack-for-customer-support): Learn how to use Slack for customer support, including integration with help desks, creating dedicated channels, and automating workflows for efficient B2B support.
+* [https://usepylon.com/blog/hubspot-slack-integration](https://usepylon.com/blog/hubspot-slack-integration): In this guide, we’ll show you how to integrate Hubspot & Slack and how to use it effectively to boost collaboration across marketing, sales, and service teams.
+* [https://usepylon.com/blog/industry](https://usepylon.com/blog/industry): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog/integrating-chatbot-knowledge-base](https://usepylon.com/blog/integrating-chatbot-knowledge-base): Learn how to integrate your chatbot & knowledge base & how doing so can save your customer support team time.
+* [https://usepylon.com/blog/internal-knowledge-base](https://usepylon.com/blog/internal-knowledge-base): We go over what an internal knowledge base is, how it can save your team time, & how to set one up.
+* [https://usepylon.com/blog/joseph-sterner](https://usepylon.com/blog/joseph-sterner): Joseph Sterner has been with Close for almost 7 years, growing the team and building out the support function.
+
+Fun fact: Close is a YC company from the W11 batch (now 13 years ago!).
+
+And now onto the spotlight 🔦
+* [https://usepylon.com/blog/knowledge-base-article-templates](https://usepylon.com/blog/knowledge-base-article-templates): We go over the main types of article templates you need to get your knowledge base off the ground & the templates we offer here at Pylon.
+* [https://usepylon.com/blog/knowledge-base-articles](https://usepylon.com/blog/knowledge-base-articles): We go over what knowledge base articles are & how to create effective KB articles that actually deflect support tickets.
+* [https://usepylon.com/blog/knowledge-base-software-2025](https://usepylon.com/blog/knowledge-base-software-2025): Discover the leading support platforms for knowledge bases in 2025, featuring top-rated tools like Pylon, comparison tables, AI features, and expert insights for B2B support teams.
+* [https://usepylon.com/blog/mana-anvar-founding-account-executive](https://usepylon.com/blog/mana-anvar-founding-account-executive): We're very excited for Mana to be joining Pylon as a founding account executive after spending time selling at xx!
+* [https://usepylon.com/blog/mei-mei-operations-manager](https://usepylon.com/blog/mei-mei-operations-manager): We're very excited for Mei Mei to be joining Pylon as our Operations Manager after spending time at Gem and Better.
+* [https://usepylon.com/blog/multi-channel-b2b-support-software-vs-legacy-tools](https://usepylon.com/blog/multi-channel-b2b-support-software-vs-legacy-tools): Multi-channel support software enables B2B companies to consolidate customer communications from Slack, MS Teams, email, chat, social media, and phone into unified platforms, delivering faster response times, higher CSAT scores, and reduced operational costs.
+* [https://usepylon.com/blog/neal-travis](https://usepylon.com/blog/neal-travis): He's the Head of Customer Experience @ AIHR, helping people develop the latest HR skills.
+Neal is a bit of a legend in the Support Driven Slack community. We're lucky to feature him here.
+* [https://usepylon.com/blog/omnichannel-chat](https://usepylon.com/blog/omnichannel-chat): We go over what omnichannel chat is, benefits of it, best practices for implementing, and case studies of successful companies.
+* [https://usepylon.com/blog/omnichannel-customer-support](https://usepylon.com/blog/omnichannel-customer-support): We go over what omnichannel customer support is, benefits of it, how to implement it, & examples of companies who had success with it.
+* [https://usepylon.com/blog/practical-guide-to-omnichannel-support](https://usepylon.com/blog/practical-guide-to-omnichannel-support): Practical, actionable approaches with 5 specific recommendations for technology platforms, team training, and performance measurement to ensure successful omnichannel support.
+* [https://usepylon.com/blog/pylon-raises-17m-series-a-led-by-andreessen-horowitz](https://usepylon.com/blog/pylon-raises-17m-series-a-led-by-andreessen-horowitz): We’re excited to announce our $17M Series A investment round, led by a16z, with continued participation from General Catalyst, YC, and others.
+* [https://usepylon.com/blog/pylon-vs-intercom-b2b-customer-support](https://usepylon.com/blog/pylon-vs-intercom-b2b-customer-support): What's the difference between Pylon and Intercom for B2B customer support? Pylon is a specialized B2B support platform that natively integrates with modern business communication channels like Slack Connect, Microsoft Teams, email, and in-app chat in a unified inbox.
+* [https://usepylon.com/blog/reports](https://usepylon.com/blog/reports): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog/richard-lee-founding-growth-marketer](https://usepylon.com/blog/richard-lee-founding-growth-marketer): We're excited to welcome Richard as our first Growth Marketer!
+* [https://usepylon.com/blog/saas-customer-support](https://usepylon.com/blog/saas-customer-support): We go over what SaaS customer support is, key components of it, and best practices for getting started.
+* [https://usepylon.com/blog/sergio-sicairos-founding-account-executive](https://usepylon.com/blog/sergio-sicairos-founding-account-executive): We're very excited for Sergio to be joining Pylon as a founding account executive after spending time selling at Guidde, Envoy, and Shippo!
+* [https://usepylon.com/blog/service-level-agreements-pylon-guide](https://usepylon.com/blog/service-level-agreements-pylon-guide): Learn how Pylon's Service Level Agreement (SLA) system helps B2B support teams manage and optimize customer response times across multiple communication channels, ensuring consistent service quality and customer satisfaction.
+* [https://usepylon.com/blog/setup-shared-inbox-gmail](https://usepylon.com/blog/setup-shared-inbox-gmail): We go over how to setup a shared inbox in Gmail, including everything from shared logins to advanced software solutions.
+* [https://usepylon.com/blog/shared-inbox](https://usepylon.com/blog/shared-inbox): We go over what a shared inbox is and the best software that makes implementing one easy.
+* [https://usepylon.com/blog/shaun-porcar](https://usepylon.com/blog/shaun-porcar): He's the Head of Customer Success (AMER & EMEA) @ Sendbird, which builds communication APIs for the entire customer journey.
+We've known Shaun for a while through the San Francisco CS community and are super lucky to feature him!
+* [https://usepylon.com/blog/slack-as-a-ticketing-system-2025](https://usepylon.com/blog/slack-as-a-ticketing-system-2025): Learn how to turn Slack into a powerful ticketing system with SLA management, ticket routing, performance tracking, and conversation-to-ticket conversion for streamlined customer support.
+* [https://usepylon.com/blog/slack-customer-support-tools-2025](https://usepylon.com/blog/slack-customer-support-tools-2025): Learn how B2B companies are scaling customer support over Slack. The complete guide to Slack-based support tools in 2025.
+* [https://usepylon.com/blog/slack-email-integration](https://usepylon.com/blog/slack-email-integration): This guide breaks down everything you need to know about Slack email integration. Learn how to set it up, its benefits, best practices, and how Pylon uses integration to supercharge your customer support.
+* [https://usepylon.com/blog/slack-integrations-customer-support-2025](https://usepylon.com/blog/slack-integrations-customer-support-2025): Discover the top 7 Slack integrations for customer support in 2025 that reduce response times by 60% and boost satisfaction by 40%. Compare Pylon, Zendesk, Intercom, and other leading platforms to find the best Slack integration for automating support workflows and managing SLAs directly in your workspace.
+* [https://usepylon.com/blog/yoona-kim-founding-product-marketer](https://usepylon.com/blog/yoona-kim-founding-product-marketer): Welcoming Pylon's first product marketer!
+* [https://usepylon.com/blog/zendesk-alternatives-2025](https://usepylon.com/blog/zendesk-alternatives-2025): Discover the top 15 Zendesk alternatives in 2025. Compare pricing, G2 ratings, and features of leading customer support platforms including Pylon, HubSpot, Zoho Desk, and more.
+* [https://usepylon.com/blog/zendesk-alternatives](https://usepylon.com/blog/zendesk-alternatives): Looking to switch from Zendesk? See 14 alternatives, including best features, pros, & cons of each to find your fit.
+
+## Blog - Product Updates
+* [https://usepylon.com/blog/news-updates](https://usepylon.com/blog/news-updates): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog/product-launch-api](https://usepylon.com/blog/product-launch-api): Pylon is officially launching our API! We are excited to unlock a lot more uses cases for our customers via our API.
+* [https://usepylon.com/blog/product-launch-community-support](https://usepylon.com/blog/product-launch-community-support): A lot of B2B products benefit from bring together their users and customers into a single community to help them collectively get value from the product in public.
+* [https://usepylon.com/blog/product-launch-conversational-ticketing](https://usepylon.com/blog/product-launch-conversational-ticketing): Automagically track, manage, and resolve your customer requests from Slack and Teams
+* [https://usepylon.com/blog/product-launch-custom-analytics](https://usepylon.com/blog/product-launch-custom-analytics): With Custom Analytics, our customers can now build their own graphs and dashboards of metrics they care about 🤯
+* [https://usepylon.com/blog/product-launch-custom-layouts](https://usepylon.com/blog/product-launch-custom-layouts): Custom layouts is a game changer for B2B support, success, and account management teams.
+* [https://usepylon.com/blog/product-launch-customer-portal](https://usepylon.com/blog/product-launch-customer-portal): Built and designed for B2B companies - it’s a dedicated place where your customers can view tickets submitted across their organization.
+* [https://usepylon.com/blog/product-launch-dark-mode](https://usepylon.com/blog/product-launch-dark-mode): We're excited to bring a more fun experience into Pylon for customer support and success teams with Dark Mode.
+* [https://usepylon.com/blog/product-launch-data-warehouse-sync](https://usepylon.com/blog/product-launch-data-warehouse-sync): More and more teams of all sizes are running their analytics, BI, and custom data workflows off their data warehouse.
+* [https://usepylon.com/blog/product-launch-email-support](https://usepylon.com/blog/product-launch-email-support): Great businesses meet their customers where they work to provide a great experience across the customer journey.
+* [https://usepylon.com/blog/product-launch-in-app-chat](https://usepylon.com/blog/product-launch-in-app-chat): As a vendor, it’s your job to help your customer get value out of your product quickly. That means answering their questions with as little friction for them as possible.
+* [https://usepylon.com/blog/product-launch-knowledge-base](https://usepylon.com/blog/product-launch-knowledge-base): A dedicated place for your team to host support content - question and answer style articles for customers, internal runbooks, and more.
+* [https://usepylon.com/blog/product-launch-macros](https://usepylon.com/blog/product-launch-macros): Macros are saved canned responses and action sets to help automate common customer interactions.
+* [https://usepylon.com/blog/product-launch-notifications](https://usepylon.com/blog/product-launch-notifications): Stay up to date on the issues you are following by subscribing to Notifications for new activity on issues you care about.
+* [https://usepylon.com/blog/product-launch-product-ticketing](https://usepylon.com/blog/product-launch-product-ticketing): Long running customer issues often require engineering work to be completed before they can be solved.
+* [https://usepylon.com/blog/product-launch-pylon-x-attio-integration](https://usepylon.com/blog/product-launch-pylon-x-attio-integration): We’re very excited to announce our partnership with Attio and the release of our native Pylon x Attio integration 🚀
+* [https://usepylon.com/blog/product-launch-roles-permissions](https://usepylon.com/blog/product-launch-roles-permissions): Now available to our Enterprise plan customers: custom roles to control what parts of Pylon users have access to!
+* [https://usepylon.com/blog/product-launch-search](https://usepylon.com/blog/product-launch-search): Pylon is launching search to help you find that old customer issue you were looking for!
+* [https://usepylon.com/blog/product-launch-slack-activity-sync](https://usepylon.com/blog/product-launch-slack-activity-sync): Automagically sync conversations in customer Slack channels as activity to Salesforce.
+* [https://usepylon.com/blog/product-launch-slack-teams-bridge](https://usepylon.com/blog/product-launch-slack-teams-bridge): Talk to your customers who use Microsoft Teams while continuing to live in Slack.
+* [https://usepylon.com/blog/product-launch-teams-assignments](https://usepylon.com/blog/product-launch-teams-assignments): Pylon can help you make sure issues get assigned to the proper owner.
+* [https://usepylon.com/blog/product-launch-trigger-groups](https://usepylon.com/blog/product-launch-trigger-groups): Create Trigger Groups to divide triggers by category, team, or function.
+* [https://usepylon.com/blog/product-launch-triggers](https://usepylon.com/blog/product-launch-triggers): With triggers, Pylon lets you quickly codify and automate these processes.
+* [https://usepylon.com/blog/product-launch-views](https://usepylon.com/blog/product-launch-views): Customer issues can get overwhelming. As your team grows, different teammates care about different sets of customer issues.
+* [https://usepylon.com/blog/releases](https://usepylon.com/blog/releases): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+
+## Blog - Team Spotlights
+* [https://usepylon.com/blog/aashish-kapur-software-engineer](https://usepylon.com/blog/aashish-kapur-software-engineer): We're excited to welcome Aashish as our Software Engineer!
+* [https://usepylon.com/blog/alex-wu-founding-engineer](https://usepylon.com/blog/alex-wu-founding-engineer): We're very excited for Alex Wu to be joining Pylon as a founding engineer after nearly 4.5 years at Samsara.
+* [https://usepylon.com/blog/andy-p-is-in-the-spotlight](https://usepylon.com/blog/andy-p-is-in-the-spotlight): He's the Head of Technical Support Cado Security, which provides the first cloud forensics and incident response platform.
+* [https://usepylon.com/blog/anish-kachinthaya-software-engineer](https://usepylon.com/blog/anish-kachinthaya-software-engineer): Excited for the very first new grad joining the Pylon team!
+* [https://usepylon.com/blog/audrey-li-founding-engineer](https://usepylon.com/blog/audrey-li-founding-engineer): We're very excited for Audrey (Dre) to be joining Pylon as a founding engineer after her tenure at Samsara, Discord, and Opal.
+* [https://usepylon.com/blog/ben-stone-founding-product-designer](https://usepylon.com/blog/ben-stone-founding-product-designer): We're excited to welcome Ben as our second Product Designer!
+* [https://usepylon.com/blog/bennett-amodio-founding-engineer](https://usepylon.com/blog/bennett-amodio-founding-engineer): We're very excited for Bennett to be joining Pylon as a founding engineer after spending several years at Luminary and Pure Storage.
+* [https://usepylon.com/blog/bryant-lin-software-engineer](https://usepylon.com/blog/bryant-lin-software-engineer): We're excited to welcome Bryant as our Software Engineer!
+* [https://usepylon.com/blog/caleb-siu-software-engineer](https://usepylon.com/blog/caleb-siu-software-engineer): We're excited to welcome Caleb as our Software Engineer!
+* [https://usepylon.com/blog/charleen-wang-software-engineer](https://usepylon.com/blog/charleen-wang-software-engineer): We're excited to welcome Charleen to the Pylon team!
+* [https://usepylon.com/blog/danielle-murphy-is-in-the-spotlight](https://usepylon.com/blog/danielle-murphy-is-in-the-spotlight): She's the Head of Support Engineering at Spacelift, an infrastructure-as-code (IaC) management platform for Terraform, OpenTofu, Terragrunt, and more.We're very lucky to work with her and to feature her today! 🙂
+* [https://usepylon.com/blog/david-yang-founding-engineer](https://usepylon.com/blog/david-yang-founding-engineer): We're very excited for David to be joining Pylon as a founding engineer after spending several years at Airbnb and Mage.
+* [https://usepylon.com/blog/gautam-ramaswamy-software-engineer](https://usepylon.com/blog/gautam-ramaswamy-software-engineer): We're excited to welcome Gautam as our Software Engineer!
+* [https://usepylon.com/blog/haley-t-is-in-the-spotlight](https://usepylon.com/blog/haley-t-is-in-the-spotlight): She leads BizOps and Post Sales at Unify, a warm outbound platform built to scale outbound.
+
+We're very excited to feature her today!
+* [https://usepylon.com/blog/how-b2b-support-teams-are-moving-faster-with-ai](https://usepylon.com/blog/how-b2b-support-teams-are-moving-faster-with-ai): This was recorded on March 11th at CSC's Customer Support Summit in NYC.
+* [https://usepylon.com/blog/jesse-chen-founding-engineer](https://usepylon.com/blog/jesse-chen-founding-engineer): We're very excited for Jesse Chen to be joining Pylon as a founding engineer after nearly 5.5 years at Samsara.
+* [https://usepylon.com/blog/john-lee-software-engineer](https://usepylon.com/blog/john-lee-software-engineer): We're very excited for John to be joining Pylon as a software engineer after spending time at Samsara, Airplane, and Airtable!
+* [https://usepylon.com/blog/jon-clark-product-support-engineer](https://usepylon.com/blog/jon-clark-product-support-engineer): We're excited to welcome Jon as our first Product Support Engineer!
+* [https://usepylon.com/blog/matt-chen-software-engineer](https://usepylon.com/blog/matt-chen-software-engineer): We're excited to welcome Matt as our Software Engineer!
+* [https://usepylon.com/blog/matthew-nagy-product-support-engineer](https://usepylon.com/blog/matthew-nagy-product-support-engineer): We're excited to welcome Matthew as our second Product Support Engineer!
+* [https://usepylon.com/blog/microsoft-teams-helpdesk-2025-guide](https://usepylon.com/blog/microsoft-teams-helpdesk-2025-guide): Transform Microsoft Teams into a powerful helpdesk platform with conversational ticketing, automated SLA management, AI agents, and advanced ticket routing for enhanced B2B customer support.
+* [https://usepylon.com/blog/nicole-yamashiro-product-support-engineer](https://usepylon.com/blog/nicole-yamashiro-product-support-engineer): Welcoming Nicole as Pylon's third Product Support Engineer!
+* [https://usepylon.com/blog/oliver-ruebener-product-designer](https://usepylon.com/blog/oliver-ruebener-product-designer): Please welcome our 3rd designer Oliver to Pylon! 🎨🌴
+* [https://usepylon.com/blog/slack-microsoft-teams-integration](https://usepylon.com/blog/slack-microsoft-teams-integration): This guide walks through the methods for connecting Slack to Microsoft Teams & best practices to help your organization streamline communication.
+* [https://usepylon.com/blog/spotlight-allie-obanion-seekout](https://usepylon.com/blog/spotlight-allie-obanion-seekout): Stepping into the spotlight today is 🔆 Allie Obanion 🔆! 
+
+She's currently an Enterprise CSM at SeekOut and is a talented Talent Advisor for many.
+* [https://usepylon.com/blog/spotlight-amber-monroe-paradigm-senior-services](https://usepylon.com/blog/spotlight-amber-monroe-paradigm-senior-services): The Spotlight follows 🔆 Amber Monroe 🔆, who’s raising the bar in CX!
+
+Amber brings over 20 years of dedicated experience in the healthcare industry and has owned and led all aspects of the customer journey. She is currently the VP of CX at Paradigm Senior Services, and we're excited to feature her today!
+* [https://usepylon.com/blog/spotlight-andrea-bumstead-kindsight](https://usepylon.com/blog/spotlight-andrea-bumstead-kindsight): Andrea Bumstead is in the 🔆 Spotlight 🔆!
+
+Her most recent role was VP of CS @ Kindsight and she has built several high-performing customer success teams across both B2B and B2C industries. 
+
+It's an honor to spotlight her today!
+* [https://usepylon.com/blog/spotlight-angela-apinyavat-inscribe](https://usepylon.com/blog/spotlight-angela-apinyavat-inscribe): Shining the Spotlight on 🔆 Angela A. 🔆 
+
+She's currently doing incredible work as the head of CS at Inscribe!
+* [https://usepylon.com/blog/spotlight-carlos-hernandez-eppo](https://usepylon.com/blog/spotlight-carlos-hernandez-eppo): Shining the Spotlight on 🔆 Carlos Hernandez 🔆 and their incredible work in Customer Success! He is currently Head of CS at Eppo, an end-to-end experimentation platform.
+
+We're excited to feature him today!
+* [https://usepylon.com/blog/spotlight-chelsea-madden-salesintel-io](https://usepylon.com/blog/spotlight-chelsea-madden-salesintel-io): The Spotlight shines bright on 🔆 Chelsea Madden 🔆 
+
+She's a seasoned CS exec and currently VP of CS at Salesintel.io.
+* [https://usepylon.com/blog/spotlight-colby-orona-skillgigs](https://usepylon.com/blog/spotlight-colby-orona-skillgigs): Colby Orona is in the 🔆 Spotlight 🔆!
+
+Colby is currently the Director of Customer Experience at SkillGigs. He has over a decade of experience in the customer success, recruiting and account management space. 
+
+We are excited to spotlight Colby today!
+* [https://usepylon.com/blog/spotlight-daryl-jason-lazaro-salesbricks](https://usepylon.com/blog/spotlight-daryl-jason-lazaro-salesbricks): Today's Spotlight is on 🔆Daryl Jason Lazaro🔆, whose dedication to customers sets them apart!
+
+Daryl currently leads customer support at Salesbricks, where he often helps our Pylon team through Pylon 🤝
+
+We're honored to feature him today!
+* [https://usepylon.com/blog/spotlight-edward-ward-delivery-solutions](https://usepylon.com/blog/spotlight-edward-ward-delivery-solutions): He's the VP of Client Services at Delivery Solutions, a UPS company that is focused on helping enterprise retailers scale.
+
+We're very excited to feature him today! 🙂
+* [https://usepylon.com/blog/spotlight-eleni-vorvis-coachem](https://usepylon.com/blog/spotlight-eleni-vorvis-coachem): 🔆Eleni Vorvis🔆 is sharing valuable and actionable advice on today's Spotlight!
+* [https://usepylon.com/blog/spotlight-emre-tekoglu-zywave](https://usepylon.com/blog/spotlight-emre-tekoglu-zywave): He's the VP of Customer Support at Zywave, which helps power the modern insurance lifecycle.
+
+We're very lucky to feature him today! 🙂
+* [https://usepylon.com/blog/spotlight-hayden-michael-alvey-accounting-seed](https://usepylon.com/blog/spotlight-hayden-michael-alvey-accounting-seed): Turning the Spotlight on ☀️Hayden Michael Alvey☀️
+
+He's a customer engagement manager at Accounting Seed and has over 10 years of CS experience.
+* [https://usepylon.com/blog/spotlight-jen-weaver-tettra](https://usepylon.com/blog/spotlight-jen-weaver-tettra): Today's Spotlight is shining on 🔆Jen Weaver 🔆
+
+10 years ago, Jen discovered her passion for customer-facing work and never looked back. Now as Head of Customer Engagement at Tettra, she crafts experiences and content that keep teams happy and engaged.
+
+We're excited to feature her insights today!
+* [https://usepylon.com/blog/spotlight-jessica-herbert-canvas-medical](https://usepylon.com/blog/spotlight-jessica-herbert-canvas-medical): The Spotlight is all yours, 🔆 Jessica Herbert 🔆! Thank you for being a light in customer support and a supporter of Pylon.
+* [https://usepylon.com/blog/spotlight-joelle-wasserman-somethingcx](https://usepylon.com/blog/spotlight-joelle-wasserman-somethingcx): Today's Spotlight is on 🔆Joelle Wasserman 🔆! 
+
+She's an incredible CX leader passionate about helping companies use support as a proactive growth engine.
+
+We're excited to feature her today!
+* [https://usepylon.com/blog/spotlight-kai-moon-complete-(yc-w22)](https://usepylon.com/blog/spotlight-kai-moon-complete-(yc-w22)): The Spotlight finds its way to 🔆 Kai Moon 🔆, a standout in CS!
+
+Before joining Complete as a Founding Customer Success, Kai built their career as the first CS leader at various startups. We are thrilled to have such an experienced CS leader using Pylon!
+* [https://usepylon.com/blog/spotlight-kateryna-shelest-katico](https://usepylon.com/blog/spotlight-kateryna-shelest-katico): Giving the Spotlight to 🔆Kateryna Shelest 🇺🇦🔆, whose work is transforming customer support operations! Kate brings over a decade of support experience and has helped build multiple support departments from the ground up.
+* [https://usepylon.com/blog/spotlight-maranda-dziekonski-id-me](https://usepylon.com/blog/spotlight-maranda-dziekonski-id-me): Maranda Dziekonski (she/her) is in the 🔆 Spotlight 🔆!
+
+Maranda is currently the VP of CS at Id.me, and she has an extensive 20+ years in the CS space. 
+
+We are excited to spotlight her today!
+* [https://usepylon.com/blog/spotlight-marc-olivier-meunier-bonne-id%C3%A9e](https://usepylon.com/blog/spotlight-marc-olivier-meunier-bonne-id%C3%A9e): Taking the Spotlight today: 🔆 Marc-Olivier Meunier 🔆, an innovator in customer experience! Marc brings over 20 years of varied experience in product development, customer engagement, and operations.
+
+We're excited to feature him today!
+* [https://usepylon.com/blog/spotlight-pablo-viera-workiva](https://usepylon.com/blog/spotlight-pablo-viera-workiva): HNY! We're excited to kick off 2025 Spotlights with Pablo V.!
+
+Pablo is currently a CSM at Workiva and comes from an extensive background of Enterprise Sales (part of 2 IPOs).
+* [https://usepylon.com/blog/spotlight-petro-perselis-hackthebox](https://usepylon.com/blog/spotlight-petro-perselis-hackthebox): Today we're spotlighting 🔆Petros Perselis🔆, a seasoned CS leader!
+* [https://usepylon.com/blog/spotlight-ramona-aubry-expert-ai](https://usepylon.com/blog/spotlight-ramona-aubry-expert-ai): Shining today’s Spotlight on 🔆 Ramona Aubry, MBA, PhD, CCSMP 🔆, a game-changer in Customer Success! 
+She has over a decade of Sales and 7+ years in CS and we're excited to feature her today.
+* [https://usepylon.com/blog/spotlight-ryan-seams-assembly-ai](https://usepylon.com/blog/spotlight-ryan-seams-assembly-ai): Stepping into the Spotlight today: 🔆 Ryan Seams 🔆, a true leader in CS!
+
+Ryan is currently Head of Customer Success at AssemblyAI, and brings over 10 years of Customer Support & Success experience. 
+
+He's also an early user of Pylon so it's our honor to feature him today!
+* [https://usepylon.com/blog/spotlight-shanta-bodhan-cornerstone](https://usepylon.com/blog/spotlight-shanta-bodhan-cornerstone): Shining the Spotlight today on 🔆Shanta Bodhan 🔆, an incredible CS leader.
+
+With over 15 years leading post-sale client teams, Shanta has redefined how software companies build and nurture customer relationships.
+
+We're excited to feature her insights today!
+* [https://usepylon.com/blog/spotlight-shimon-perry-sellics](https://usepylon.com/blog/spotlight-shimon-perry-sellics): Shimon Perry is in the 🔆 Spotlight 🔆!
+
+He's currently a mentor at QUAY Acceleration, helping B2B entrepreneurs with their post-sales strategy. Prior to this he has been in many CS leadership roles such as VP of Customer Success & Support at Sellics
+
+It's an honor to spotlight him today!
+* [https://usepylon.com/blog/spotlight-thibaut-martin-smart-role](https://usepylon.com/blog/spotlight-thibaut-martin-smart-role): Brightening the Spotlight with 🔆Thibaut Martin 🦊🔆 and their insights on support innovation! Thibaut brings over a decade of support experience ranging from the front lines at Google to various CX leadership roles.
+* [https://usepylon.com/blog/spotlight-thomas-magnifico-d-id](https://usepylon.com/blog/spotlight-thomas-magnifico-d-id): Turning the Spotlight towards a CS visionary, 🔆 Thomas Magnifico 🔆 
+
+Thomas brings over 15 years of leading post-sale client-facing teams at software companies including Customer / Technical Success, and Customer Support.
+
+We're excited to feature him today!
+* [https://usepylon.com/blog/spotlight-zac-hodgkin-panther](https://usepylon.com/blog/spotlight-zac-hodgkin-panther): Brightening your feed with today's Spotlight: 🔆 Zac Hodgkin 🔆. He's a champion of customer support and one of Pylon's early supporters!
+* [https://usepylon.com/blog/spotlight](https://usepylon.com/blog/spotlight): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog/teams](https://usepylon.com/blog/teams): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog/terrance-godfrey-ii-is-in-the-spotlight](https://usepylon.com/blog/terrance-godfrey-ii-is-in-the-spotlight): He's the Founding CSM at Nooks, an AI-Powered Parallel Dialer & Virtual Salesfloor powering the best SDR and BDR teams.
+
+We've had the pleasure of knowing Terrance for over a year now, and as you'll learn he made the interesting transition from Sales to CS. Enjoy!
+* [https://usepylon.com/blog/tom-zhou-founding-engineer](https://usepylon.com/blog/tom-zhou-founding-engineer): We're very excited for Tom Zhou to be joining Pylon as a founding engineer after nearly 5 years at Samsara.
+* [https://usepylon.com/blog/wendy-vang-founding-designer](https://usepylon.com/blog/wendy-vang-founding-designer): We're very excited for Wendy to be joining Pylon as a founding designer after spending over 8 years at Amplitude.
+
+## Resources
+* [https://usepylon.com/changelog-older-posts](https://usepylon.com/changelog-older-posts): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/changelog](https://usepylon.com/changelog): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/webinars/ai-in-knowledge-management](https://usepylon.com/webinars/ai-in-knowledge-management): Empowering Customer Support Teams of All Sizes
+* [https://usepylon.com/whitepaper-state-of-slack](https://usepylon.com/whitepaper-state-of-slack): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+
+## Legal & Policies
+* [https://usepylon.com/data-processing-agreement](https://usepylon.com/data-processing-agreement): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/partner-agreement](https://usepylon.com/partner-agreement): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/privacy](https://usepylon.com/privacy): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/subprocessors](https://usepylon.com/subprocessors): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/terms](https://usepylon.com/terms): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+
+## Other Pages
+* [https://usepylon.com/404](https://usepylon.com/404): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/blog](https://usepylon.com/blog): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/case-study](https://usepylon.com/case-study): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/get-started](https://usepylon.com/get-started): Ready to meet with the Pylon team and get started? Fill out your info below and let's schedule a time.
+* [https://usepylon.com/industry-targeted-landing-pages](https://usepylon.com/industry-targeted-landing-pages): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/pylon-vs-front-2](https://usepylon.com/pylon-vs-front-2): Front isn't built for B2B companies. Your best customers want issues resolved ASAP on channels like Live Chat, Slack, and Teams. Pylon’s unified inbox allows you to support customers where they are.
+* [https://usepylon.com/pylon-vs-front-test](https://usepylon.com/pylon-vs-front-test): Front isn't built for B2B companies. Your best customers want issues resolved ASAP on channels like Live Chat, Slack, and Teams. Pylon’s unified inbox allows you to support customers where they are.
+* [https://usepylon.com/pylon-vs-front](https://usepylon.com/pylon-vs-front): Front is an outdated legacy support tool for B2B. Your best customers want issues resolved ASAP on channels like Live Chat, Slack, and Teams. Pylon’s unified inbox allows you to support customers where they are.
+* [https://usepylon.com/pylon-vs-intercom](https://usepylon.com/pylon-vs-intercom): Intercom is an outdated legacy support tool especially for B2B companies. Your best customers want issues resolved ASAP on channels like Live Chat, Slack, and Teams. Pylon’s unified inbox allows you to support customers where they are.
+* [https://usepylon.com/slack-ticketing](https://usepylon.com/slack-ticketing): Pylon is support tool built for B2B companies. Managing tickets through Slack is easy with Pylon. Manage hundreds of customer channels and tickets using AI and advanced triggers & automations.
+* [https://usepylon.com/thanks](https://usepylon.com/thanks): Support platform built for B2B companies. One tool for your ticketing, chat widget, knowledge base, AI support, customer portal, and more.
+* [https://usepylon.com/zendesk-vs-pylon-2](https://usepylon.com/zendesk-vs-pylon-2): Zendesk is an outdated legacy support tool. Your best customers want issues resolved ASAP on channels like Live Chat, Slack, and Teams. Pylon’s unified inbox allows you to support customers where they are.
+* [https://usepylon.com/zendesk-vs-pylon](https://usepylon.com/zendesk-vs-pylon): Zendesk is an outdated legacy support tool. Your best customers want issues resolved ASAP on channels like Live Chat, Slack, and Teams. Pylon’s unified inbox allows you to support customers where they are.
